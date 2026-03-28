@@ -1,0 +1,23 @@
+# VISION V2 — Proxy List Template
+# ─────────────────────────────────────────────────────────────
+# Add one proxy per line. Lines starting with '#' are ignored.
+#
+# Supported formats:
+#   socks5://host:port
+#   socks4://host:port
+#   host:port            (defaults to SOCKS5)
+#
+# Examples:
+#   socks5://127.0.0.1:1080
+#   socks4://192.168.1.10:4145
+#   45.76.100.10:1080
+#
+# Free proxy lists (verify before use):
+#   https://www.socks-proxy.net/
+#   https://spys.one/en/socks-proxy-list/
+#   https://proxylist.geonode.com/
+#
+# ─────────────────────────────────────────────────────────────
+# Populate below this line:
+
+# socks5://127.0.0.1:1080

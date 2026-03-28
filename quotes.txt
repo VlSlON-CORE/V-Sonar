@@ -1,0 +1,44 @@
+# VISION V2 — Wisdom Quotes
+# Format: AUTHOR|QUOTE
+# Lines starting with '#' are ignored.
+# ─────────────────────────────────────────────────────────────
+
+Sun Tzu|Know thy enemy and know thyself; in a hundred battles, you will never be defeated.
+Sun Tzu|All warfare is based on deception.
+Sun Tzu|If you know the enemy and know yourself, you need not fear the result of a hundred battles.
+Sun Tzu|Let your plans be dark and impenetrable as night, and when you move, fall like a thunderbolt.
+Sun Tzu|Supreme excellence consists in breaking the enemy's resistance without fighting.
+Sun Tzu|Appear weak when you are strong, and strong when you are weak.
+Sun Tzu|The supreme art of war is to subdue the enemy without fighting.
+Sun Tzu|Move swift as the wind, and closely formed as the wood. Attack like the fire, and be still as the mountain.
+Sun Tzu|He who is prudent and lies in wait for an enemy who is not, will be victorious.
+Sun Tzu|Victorious warriors win first and then go to war, while defeated warriors go to war first and then seek to win.
+Sun Tzu|In the midst of chaos, there is also opportunity.
+Sun Tzu|To know your enemy, you must become your enemy.
+Sun Tzu|The general who wins the battle makes many calculations in his temple before the battle is fought.
+Sun Tzu|Strategy without tactics is the slowest route to victory. Tactics without strategy is the noise before defeat.
+Sun Tzu|Opportunities multiply as they are seized.
+Kevin Mitnick|Companies spend millions of dollars on firewalls and secure access devices, and it's money wasted. The human element is the weakest link in security.
+Kevin Mitnick|The key to social engineering is influence and persuasion.
+Bruce Schneier|Security is not a product, but a process.
+Bruce Schneier|If you think technology can solve your security problems, then you don't understand the problems and you don't understand the technology.
+Bruce Schneier|The user's going to pick dancing pigs over security every time.
+Miyamoto Musashi|Think lightly of yourself and deeply of the world.
+Miyamoto Musashi|You must understand that there is more than one path to the top of the mountain.
+Lao Tzu|Knowing others is intelligence; knowing yourself is true wisdom.
+Lao Tzu|A journey of a thousand miles begins with a single step.
+Lao Tzu|To the mind that is still, the whole universe surrenders.
+Marcus Aurelius|The best revenge is not to be like your enemy.
+Marcus Aurelius|Waste no more time arguing what a good man should be. Be one.
+Epictetus|It's not what happens to you, but how you react to it that matters.
+Francis Bacon|Knowledge is power.
+Robert Greene|Lord, protect me from my friends; I can take care of my enemies.
+Robert Greene|The best deceptions are the ones that seem to give the other person a choice.
+Heraclitus|Much learning does not teach understanding.
+Anonymous|Reconnaissance is not hacking. It is intelligence gathering — the oldest art of war.
+Anonymous|The attacker only needs to be right once. The defender must be right every time.
+Anonymous|In the digital age, information is the ultimate weapon.
+Anonymous|An open port is an open door. Know which doors you've left open.
+Anonymous|Enumerate everything. Assume nothing.
+Ancient Proverb|He who has information, has power.
+Ancient Proverb|Measure twice, cut once.
